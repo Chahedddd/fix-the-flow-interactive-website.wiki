@@ -16,4 +16,4 @@
 
 **2018 (Zijn team)** - Hij controleerde de code van zijn team en deed elke dag een code & design review.
 
-**2026 (AI)** - De eerste klant weigerde te betalen omdat het 'niet goed genoeg was'.
+**2026 (AI)** - De eerste klant weigerde te betalen omdat het 'niet goed genoeg was'. AI gebruiken ze om code te schrijven, fouten op te sporen en afspraken te onthouden zodat er meer tijd is om met klanten te praten, kiezen wat ze gaan bouwen en controleren + aftekenen.
